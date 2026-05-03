@@ -18,6 +18,6 @@
   "homepage": "https://github.com/CameronR2802/Set-Hacks-Surplus-Deficit#readme",
   "dependencies": {
     "fs": "0.0.1-security",
-    "uuid": "^8.2.0"
+    "uuid": "^14.0.0"
   }
 }
